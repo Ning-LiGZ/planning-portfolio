@@ -1,0 +1,31 @@
+# ---- 原始内部资料：默认不入库，请勿随意解除 ----
+*.doc
+*.docx
+*.xls
+*.xlsx
+*.ppt
+*.pptx
+*.pdf
+*.key
+*.pem
+*.p12
+.env
+.env.*
+
+# 说明：确需公开某份 PDF（如个人简历），用 `git add -f 文件名` 强制加入。
+
+# ---- 系统与编辑器 ----
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*~
+
+# ---- 临时与构建 ----
+*.tmp
+*.log
+node_modules/
+dist/
+__pycache__/
