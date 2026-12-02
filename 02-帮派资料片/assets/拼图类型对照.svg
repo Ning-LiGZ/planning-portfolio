@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 430" width="960" height="430" font-family="'Microsoft YaHei','PingFang SC',sans-serif">
+  <rect width="960" height="430" fill="#FBFAF8"/>
+
+  <text x="36" y="44" font-size="21" font-weight="700" fill="#1F2328">沙盘拼图：拼图块类型对照</text>
+  <text x="36" y="68" font-size="12.5" fill="#7A7F87">每块拼图四条边各带一种地形类型；落位时只比对要贴合的那一条边，四条边不必相同。</text>
+
+  <!-- 四个拼图块 -->
+  <g>
+    <rect x="50" y="94" width="84" height="84" rx="8" fill="#FFFFFF" stroke="#E4DCD2"/>
+    <rect x="50" y="96" width="84" height="11" fill="#F2DAD3"/>
+    <rect x="50" y="165" width="84" height="11" fill="#DCE7D6"/>
+    <rect x="52" y="107" width="11" height="58" fill="#F2DAD3"/>
+    <rect x="121" y="107" width="11" height="58" fill="#EADFC8"/>
+    <text x="92" y="146" font-size="15" font-weight="700" fill="#8A9096" text-anchor="middle">A</text>
+    <text x="92" y="200" font-size="11.5" fill="#5F656B" text-anchor="middle">转角块</text>
+  </g>
+  <g>
+    <rect x="170" y="94" width="84" height="84" rx="8" fill="#FFFFFF" stroke="#E4DCD2"/>
+    <rect x="170" y="96" width="84" height="11" fill="#DCE7D6"/>
+    <rect x="170" y="165" width="84" height="11" fill="#DCE7D6"/>
+    <rect x="172" y="107" width="11" height="58" fill="#DCE7D6"/>
+    <rect x="241" y="107" width="11" height="58" fill="#DCE7D6"/>
+    <text x="212" y="146" font-size="15" font-weight="700" fill="#8A9096" text-anchor="middle">B</text>
+    <text x="212" y="200" font-size="11.5" fill="#5F656B" text-anchor="middle">草地块</text>
+  </g>
+  <g>
+    <rect x="290" y="94" width="84" height="84" rx="8" fill="#FFFFFF" stroke="#E4DCD2"/>
+    <rect x="290" y="96" width="84" height="11" fill="#EADFC8"/>
+    <rect x="290" y="165" width="84" height="11" fill="#EADFC8"/>
+    <rect x="292" y="107" width="11" height="58" fill="#DCE7D6"/>
+    <rect x="361" y="107" width="11" height="58" fill="#DCE7D6"/>
+    <text x="332" y="146" font-size="15" font-weight="700" fill="#8A9096" text-anchor="middle">C</text>
+    <text x="332" y="200" font-size="11.5" fill="#5F656B" text-anchor="middle">道路贯通块</text>
+  </g>
+  <g>
+    <rect x="410" y="94" width="84" height="84" rx="8" fill="#FFFFFF" stroke="#E4DCD2"/>
+    <rect x="410" y="96" width="84" height="11" fill="#F2DAD3"/>
+    <rect x="410" y="165" width="84" height="11" fill="#F2DAD3"/>
+    <rect x="412" y="107" width="11" height="58" fill="#F2DAD3"/>
+    <rect x="481" y="107" width="11" height="58" fill="#F2DAD3"/>
+    <text x="452" y="146" font-size="15" font-weight="700" fill="#8A9096" text-anchor="middle">D</text>
+    <text x="452" y="200" font-size="11.5" fill="#5F656B" text-anchor="middle">军营块</text>
+  </g>
+
+  <!-- 对照表 -->
+  <g font-size="11" fill="#9AA0A6">
+    <text x="546" y="106">拼图块</text>
+    <text x="665" y="106" text-anchor="middle">上</text>
+    <text x="737" y="106" text-anchor="middle">右</text>
+    <text x="809" y="106" text-anchor="middle">下</text>
+    <text x="881" y="106" text-anchor="middle">左</text>
+  </g>
+  <path d="M546 114 H912" stroke="#E4DCD2"/>
+
+  <text x="546" y="146" font-size="12.5" fill="#33383D">A  转角块</text>
+  <rect x="641" y="130" width="48" height="22" rx="4" fill="#F2DAD3"/><text x="665" y="145" font-size="10.5" fill="#8A5B52" text-anchor="middle">军营</text>
+  <rect x="713" y="130" width="48" height="22" rx="4" fill="#EADFC8"/><text x="737" y="145" font-size="10.5" fill="#8A6B2C" text-anchor="middle">道路</text>
+  <rect x="785" y="130" width="48" height="22" rx="4" fill="#DCE7D6"/><text x="809" y="145" font-size="10.5" fill="#4E6B47" text-anchor="middle">草地</text>
+  <rect x="857" y="130" width="48" height="22" rx="4" fill="#F2DAD3"/><text x="881" y="145" font-size="10.5" fill="#8A5B52" text-anchor="middle">军营</text>
+  <path d="M546 162 H912" stroke="#EFE9E0"/>
+
+  <text x="546" y="188" font-size="12.5" fill="#33383D">B  草地块</text>
+  <rect x="641" y="172" width="48" height="22" rx="4" fill="#DCE7D6"/><text x="665" y="187" font-size="10.5" fill="#4E6B47" text-anchor="middle">草地</text>
+  <rect x="713" y="172" width="48" height="22" rx="4" fill="#DCE7D6"/><text x="737" y="187" font-size="10.5" fill="#4E6B47" text-anchor="middle">草地</text>
+  <rect x="785" y="172" width="48" height="22" rx="4" fill="#DCE7D6"/><text x="809" y="187" font-size="10.5" fill="#4E6B47" text-anchor="middle">草地</text>
+  <rect x="857" y="172" width="48" height="22" rx="4" fill="#DCE7D6"/><text x="881" y="187" font-size="10.5" fill="#4E6B47" text-anchor="middle">草地</text>
+  <path d="M546 204 H912" stroke="#EFE9E0"/>
+
+  <text x="546" y="230" font-size="12.5" fill="#33383D">C  道路贯通</text>
+  <rect x="641" y="214" width="48" height="22" rx="4" fill="#EADFC8"/><text x="665" y="229" font-size="10.5" fill="#8A6B2C" text-anchor="middle">道路</text>
+  <rect x="713" y="214" width="48" height="22" rx="4" fill="#DCE7D6"/><text x="737" y="229" font-size="10.5" fill="#4E6B47" text-anchor="middle">草地</text>
+  <rect x="785" y="214" width="48" height="22" rx="4" fill="#EADFC8"/><text x="809" y="229" font-size="10.5" fill="#8A6B2C" text-anchor="middle">道路</text>
+  <rect x="857" y="214" width="48" height="22" rx="4" fill="#DCE7D6"/><text x="881" y="229" font-size="10.5" fill="#4E6B47" text-anchor="middle">草地</text>
+  <path d="M546 246 H912" stroke="#EFE9E0"/>
+
+  <text x="546" y="272" font-size="12.5" fill="#33383D">D  军营块</text>
+  <rect x="641" y="256" width="48" height="22" rx="4" fill="#F2DAD3"/><text x="665" y="271" font-size="10.5" fill="#8A5B52" text-anchor="middle">军营</text>
+  <rect x="713" y="256" width="48" height="22" rx="4" fill="#F2DAD3"/><text x="737" y="271" font-size="10.5" fill="#8A5B52" text-anchor="middle">军营</text>
+  <rect x="785" y="256" width="48" height="22" rx="4" fill="#F2DAD3"/><text x="809" y="271" font-size="10.5" fill="#8A5B52" text-anchor="middle">军营</text>
+  <rect x="857" y="256" width="48" height="22" rx="4" fill="#F2DAD3"/><text x="881" y="271" font-size="10.5" fill="#8A5B52" text-anchor="middle">军营</text>
+  <path d="M546 286 H912" stroke="#E4DCD2"/>
+
+  <text x="546" y="308" font-size="11" fill="#9AA0A6">同一张沙盘上四种块都可能出现，玩家要判断的是「哪条边朝哪边」。</text>
+  <text x="546" y="328" font-size="11" fill="#9AA0A6">各类块的数量由拼图库控制，库用尽时无法继续落位。</text>
+
+  <!-- 判定规则 -->
+  <text x="36" y="248" font-size="11.5" fill="#9AA0A6" letter-spacing="1">落位判定顺序</text>
+  <g font-size="12.5" fill="#5F656B">
+    <circle cx="44" cy="268" r="8" fill="#2F5D62"/><text x="44" y="272" font-size="10.5" fill="#FFFFFF" text-anchor="middle">1</text>
+    <text x="60" y="272">取新拼图朝外的那条边（要贴过去的一边）</text>
+    <circle cx="44" cy="296" r="8" fill="#2F5D62"/><text x="44" y="300" font-size="10.5" fill="#FFFFFF" text-anchor="middle">2</text>
+    <text x="60" y="300">取目标格子对侧那条边</text>
+    <circle cx="44" cy="324" r="8" fill="#2F5D62"/><text x="44" y="328" font-size="10.5" fill="#FFFFFF" text-anchor="middle">3</text>
+    <text x="60" y="328">两条边类型相同 → 允许落位；不同 → 判定失败并高亮不可落位</text>
+  </g>
+
+  <rect x="36" y="348" width="486" height="52" rx="9" fill="#FFFFFF" stroke="#E4DCD2"/>
+  <text x="52" y="370" font-size="12" font-weight="700" fill="#B23A2F">为什么不是「四边全等」才算可拼</text>
+  <text x="52" y="390" font-size="11.5" fill="#5F656B">只比对贴合边，才能产出转角块与贯通块这类有信息量的拼图。</text>
+
+  <text x="36" y="418" font-size="11" fill="#9AA0A6">注：边的颜色仅表示地形类型，实际美术表现不在本文档范围内。</text>
+</svg>
