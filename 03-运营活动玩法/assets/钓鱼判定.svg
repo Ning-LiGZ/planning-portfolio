@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" font-family="'Microsoft YaHei','PingFang SC',sans-serif">
+  <rect width="960" height="420" fill="#FBFAF8"/>
+
+  <text x="36" y="46" font-size="21" font-weight="700" fill="#1F2328">限时玩法：钓鱼 · 遛鱼判定原型</text>
+  <text x="36" y="70" font-size="12.5" fill="#7A7F87">三条设计线同时成立：操作天花板 · 付费调节器 · 挂机兜底</text>
+
+  <!-- 遛鱼进度 -->
+  <text x="80" y="112" font-size="11.5" fill="#7A7F87">遛鱼进度</text>
+  <rect x="80" y="120" width="660" height="14" rx="7" fill="#EDE7DF"/>
+  <rect x="80" y="120" width="440" height="14" rx="7" fill="#2F5D62"/>
+  <text x="748" y="132" font-size="11" fill="#5F656B">67%</text>
+
+  <!-- 判定条 -->
+  <text x="80" y="166" font-size="11.5" fill="#7A7F87">光标判定区（长按使光标留在区间内，进度累积；松手光标回落）</text>
+  <rect x="80" y="178" width="660" height="40" rx="8" fill="#FFFFFF" stroke="#E4DCD2"/>
+  <rect x="352" y="178" width="118" height="40" fill="#DCE7D6"/>
+  <path d="M352 178 V218 M470 178 V218" stroke="#2F5D62" stroke-width="1.4"/>
+  <text x="411" y="203" font-size="11" fill="#2F5D62" text-anchor="middle">有效判定区</text>
+  <line x1="420" y1="170" x2="420" y2="226" stroke="#B23A2F" stroke-width="2"/>
+  <circle cx="420" cy="170" r="4" fill="#B23A2F"/>
+  <text x="420" y="240" font-size="10.5" fill="#B23A2F" text-anchor="middle">光标</text>
+  <text x="80" y="242" font-size="10.5" fill="#9AA0A6">松开 → 光标回落，进度停止累积</text>
+
+  <!-- 完美操作 -->
+  <rect x="500" y="232" width="264" height="52" rx="9" fill="#FFFFFF" stroke="#E4DCD2"/>
+  <text x="516" y="253" font-size="11.5" font-weight="700" fill="#B23A2F">完美操作</text>
+  <text x="516" y="272" font-size="11" fill="#5F656B">提升袖珍 / 超重鱼与「锦鲤」的概率</text>
+
+  <!-- 三件钓具 -->
+  <text x="80" y="292" font-size="11.5" fill="#9AA0A6" letter-spacing="1">三件钓具各占一个操作维度，而不是简单加数值</text>
+  <g>
+    <rect x="80" y="304" width="200" height="56" rx="9" fill="#FFFFFF" stroke="#E4DCD2"/>
+    <text x="96" y="326" font-size="12.5" font-weight="700" fill="#2F5D62">鱼竿</text>
+    <text x="96" y="346" font-size="11" fill="#5F656B">控遛鱼速度</text>
+    <rect x="296" y="304" width="200" height="56" rx="9" fill="#FFFFFF" stroke="#E4DCD2"/>
+    <text x="312" y="326" font-size="12.5" font-weight="700" fill="#2F5D62">鱼线</text>
+    <text x="312" y="346" font-size="11" fill="#5F656B">控可钓水层</text>
+    <rect x="512" y="304" width="200" height="56" rx="9" fill="#FFFFFF" stroke="#E4DCD2"/>
+    <text x="528" y="326" font-size="12.5" font-weight="700" fill="#2F5D62">鱼钩</text>
+    <text x="528" y="346" font-size="11" fill="#5F656B">控判定框大小</text>
+  </g>
+  <rect x="728" y="304" width="196" height="56" rx="9" fill="#F7F4EF" stroke="#E4DCD2"/>
+  <text x="744" y="326" font-size="12" font-weight="700" fill="#8A6B2C">挂机兜底</text>
+  <text x="744" y="346" font-size="11" fill="#6B7176">用公式判定替代操作</text>
+
+  <text x="36" y="394" font-size="12" fill="#7A7F87">鱼饵分五种并把随机性做成可购买、可定向的调节器；社交层为双人协作沉船宝箱，含队友未准备、协助次数上限、中途离开等完整异常流程。</text>
+</svg>

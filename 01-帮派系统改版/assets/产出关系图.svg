@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" width="960" height="500" font-family="'Microsoft YaHei','PingFang SC',sans-serif">
+  <rect width="960" height="500" fill="#FBFAF8"/>
+
+  <text x="36" y="46" font-size="21" font-weight="700" fill="#1F2328">帮派产出关系：一横三纵</text>
+  <text x="36" y="70" font-size="12.5" fill="#7A7F87">所有模块围绕一条活跃度主线重组，而不是逐个模块打补丁</text>
+
+  <text x="36" y="106" font-size="11.5" fill="#9AA0A6" letter-spacing="1">日常行为输入</text>
+  <text x="630" y="106" font-size="11.5" fill="#9AA0A6" letter-spacing="1">三条纵向兑现线</text>
+
+  <!-- 输入 -->
+  <g>
+    <rect x="36" y="120" width="210" height="42" rx="8" fill="#FFFFFF" stroke="#E4DCD2"/>
+    <text x="50" y="147" font-size="13" fill="#33383D">每日悬赏（固定刷新）</text>
+    <rect x="36" y="172" width="210" height="42" rx="8" fill="#FFFFFF" stroke="#E4DCD2"/>
+    <text x="50" y="199" font-size="13" fill="#33383D">委托悬赏（长老付费发布）</text>
+    <rect x="36" y="224" width="210" height="42" rx="8" fill="#FFFFFF" stroke="#E4DCD2"/>
+    <text x="50" y="251" font-size="13" fill="#33383D">参与帮派 Boss</text>
+    <rect x="36" y="276" width="210" height="42" rx="8" fill="#FFFFFF" stroke="#E4DCD2"/>
+    <text x="50" y="303" font-size="13" fill="#33383D">灵田种植</text>
+    <rect x="36" y="328" width="210" height="42" rx="8" fill="#FFFFFF" stroke="#E4DCD2"/>
+    <text x="50" y="355" font-size="13" fill="#33383D">帮派战 / 竞拍参与</text>
+  </g>
+
+  <!-- 输入汇总线 -->
+  <path d="M246 141 H282 M246 193 H282 M246 245 H282 M246 297 H282 M246 349 H282" stroke="#C9C0B4" stroke-width="1.4"/>
+  <path d="M282 141 V349" stroke="#C9C0B4" stroke-width="1.4"/>
+  <path d="M282 245 H316" stroke="#B23A2F" stroke-width="1.8"/>
+  <path d="M316 245 l-9 -5 v10 z" fill="#B23A2F"/>
+
+  <!-- 中心 -->
+  <rect x="320" y="196" width="252" height="98" rx="12" fill="#FBEFEC" stroke="#D9A79F" stroke-width="1.2"/>
+  <text x="446" y="234" font-size="19" font-weight="700" fill="#B23A2F" text-anchor="middle">帮派活跃度</text>
+  <text x="446" y="258" font-size="11.5" fill="#9A6A62" text-anchor="middle">门槛 · 排名依据 · 分红凭证</text>
+  <text x="446" y="278" font-size="11" fill="#B79C96" text-anchor="middle">贯穿全线的横向主线</text>
+
+  <!-- 输出 -->
+  <path d="M572 245 H598" stroke="#B23A2F" stroke-width="1.8"/>
+  <path d="M598 245 V165 M598 245 V283 M598 245 V401" stroke="#C9C0B4" stroke-width="1.4"/>
+  <path d="M598 165 H626 M598 283 H626 M598 401 H626" stroke="#C9C0B4" stroke-width="1.4"/>
+  <path d="M626 165 l-9 -5 v10 z M626 283 l-9 -5 v10 z M626 401 l-9 -5 v10 z" fill="#B23A2F"/>
+
+  <g>
+    <rect x="632" y="118" width="292" height="94" rx="9" fill="#FFFFFF" stroke="#E4DCD2"/>
+    <circle cx="654" cy="142" r="9" fill="#2F5D62"/>
+    <text x="654" y="146" font-size="11" fill="#FFFFFF" text-anchor="middle" font-weight="700">1</text>
+    <text x="672" y="147" font-size="14.5" font-weight="700" fill="#2F5D62">帮派商店</text>
+    <text x="650" y="172" font-size="12" fill="#5F656B">活跃度门槛解锁高级货架</text>
+    <text x="650" y="193" font-size="12" fill="#5F656B">承接帮贡存量，给出消耗出口</text>
+  </g>
+  <g>
+    <rect x="632" y="236" width="292" height="94" rx="9" fill="#FFFFFF" stroke="#E4DCD2"/>
+    <circle cx="654" cy="260" r="9" fill="#2F5D62"/>
+    <text x="654" y="264" font-size="11" fill="#FFFFFF" text-anchor="middle" font-weight="700">2</text>
+    <text x="672" y="265" font-size="14.5" font-weight="700" fill="#2F5D62">天工坊</text>
+    <text x="650" y="290" font-size="12" fill="#5F656B">天工令全帮共捐，进度条共享</text>
+    <text x="650" y="311" font-size="12" fill="#5F656B">产物由长老设定后锁定，24h 冷却</text>
+  </g>
+  <g>
+    <rect x="632" y="354" width="292" height="94" rx="9" fill="#FFFFFF" stroke="#E4DCD2"/>
+    <circle cx="654" cy="378" r="9" fill="#2F5D62"/>
+    <text x="654" y="382" font-size="11" fill="#FFFFFF" text-anchor="middle" font-weight="700">3</text>
+    <text x="672" y="383" font-size="14.5" font-weight="700" fill="#2F5D62">竞拍与排行</text>
+    <text x="650" y="408" font-size="12" fill="#5F656B">个人宝箱 / 帮派周榜 / 职位差异奖励</text>
+    <text x="650" y="429" font-size="12" fill="#5F656B">竞拍手续费按活跃度返还分红</text>
+  </g>
+
+  <text x="36" y="466" font-size="12" fill="#7A7F87">左列为产出源，右列为消耗与兑现端；七类来源的货币与材料汇总到一张跨模块产出看板，用于倒推养成消耗曲线。</text>
+</svg>

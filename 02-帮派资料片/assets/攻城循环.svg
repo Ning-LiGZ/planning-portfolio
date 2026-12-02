@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 430" width="960" height="430" font-family="'Microsoft YaHei','PingFang SC',sans-serif">
+  <rect width="960" height="430" fill="#FBFAF8"/>
+
+  <text x="36" y="46" font-size="21" font-weight="700" fill="#1F2328">攻城占领：核心循环</text>
+  <text x="36" y="70" font-size="12.5" fill="#7A7F87">占领不是终点——占得越多，越要守，这是这个玩法唯一的压力来源</text>
+
+  <text x="36" y="104" font-size="11.5" fill="#9AA0A6" letter-spacing="1">资源约束：兵力上限 · 单次出兵上限 → 把节奏压成「每天上线几次」</text>
+
+  <!-- 五个节点 -->
+  <g>
+    <rect x="30" y="124" width="148" height="84" rx="10" fill="#FFFFFF" stroke="#E4DCD2"/>
+    <text x="104" y="156" font-size="14.5" font-weight="700" fill="#2F3A3C" text-anchor="middle">征兵</text>
+    <text x="104" y="178" font-size="11" fill="#7A7F87" text-anchor="middle">按等级持续产出</text>
+    <text x="104" y="194" font-size="11" fill="#7A7F87" text-anchor="middle">积累可用兵力</text>
+  </g>
+  <g>
+    <rect x="218" y="124" width="148" height="84" rx="10" fill="#FFFFFF" stroke="#E4DCD2"/>
+    <text x="292" y="156" font-size="14.5" font-weight="700" fill="#2F3A3C" text-anchor="middle">清剿流寇</text>
+    <text x="292" y="178" font-size="11" fill="#7A7F87" text-anchor="middle">沿已激活道路推进</text>
+    <text x="292" y="194" font-size="11" fill="#7A7F87" text-anchor="middle">三兵种互克</text>
+  </g>
+  <g>
+    <rect x="406" y="124" width="148" height="84" rx="10" fill="#FBEFEC" stroke="#D9A79F"/>
+    <text x="480" y="156" font-size="14.5" font-weight="700" fill="#B23A2F" text-anchor="middle">占领城池</text>
+    <text x="480" y="178" font-size="11" fill="#9A6A62" text-anchor="middle">开启新的道路</text>
+    <text x="480" y="194" font-size="11" fill="#9A6A62" text-anchor="middle">决定下一座目标</text>
+  </g>
+  <g>
+    <rect x="594" y="124" width="148" height="84" rx="10" fill="#FFFFFF" stroke="#E4DCD2"/>
+    <text x="668" y="156" font-size="14.5" font-weight="700" fill="#2F3A3C" text-anchor="middle">持续产出</text>
+    <text x="668" y="178" font-size="11" fill="#7A7F87" text-anchor="middle">城池按时产出</text>
+    <text x="668" y="194" font-size="11" fill="#7A7F87" text-anchor="middle">全帮成员可领</text>
+  </g>
+  <g>
+    <rect x="782" y="124" width="148" height="84" rx="10" fill="#FFFFFF" stroke="#E4DCD2"/>
+    <text x="856" y="156" font-size="14.5" font-weight="700" fill="#2F3A3C" text-anchor="middle">敌人反攻</text>
+    <text x="856" y="178" font-size="11" fill="#7A7F87" text-anchor="middle">占领数达阈值触发</text>
+    <text x="856" y="194" font-size="11" fill="#7A7F87" text-anchor="middle">强度随占领数上升</text>
+  </g>
+
+  <!-- 横向箭头 -->
+  <path d="M178 166 H212" stroke="#C9C0B4" stroke-width="1.6"/>
+  <path d="M212 166 l-8 -5 v10 z" fill="#C9C0B4"/>
+  <path d="M366 166 H400" stroke="#C9C0B4" stroke-width="1.6"/>
+  <path d="M400 166 l-8 -5 v10 z" fill="#C9C0B4"/>
+  <path d="M554 166 H588" stroke="#C9C0B4" stroke-width="1.6"/>
+  <path d="M588 166 l-8 -5 v10 z" fill="#C9C0B4"/>
+  <path d="M742 166 H776" stroke="#C9C0B4" stroke-width="1.6"/>
+  <path d="M776 166 l-8 -5 v10 z" fill="#C9C0B4"/>
+
+  <!-- 回流线 -->
+  <path d="M856 208 V266 H104 V214" fill="none" stroke="#B23A2F" stroke-width="1.8" stroke-dasharray="5 4"/>
+  <path d="M104 214 l-5 9 h10 z" fill="#B23A2F"/>
+  <rect x="392" y="252" width="176" height="26" rx="13" fill="#FBFAF8"/>
+  <text x="480" y="270" font-size="11.5" fill="#B23A2F" text-anchor="middle">反攻即压力：御敌与停产</text>
+
+  <!-- 三层奖励 -->
+  <text x="36" y="308" font-size="11.5" fill="#9AA0A6" letter-spacing="1">三层奖励对应三种行为</text>
+  <g>
+    <rect x="36" y="322" width="200" height="40" rx="8" fill="#FFFFFF" stroke="#E4DCD2"/>
+    <text x="52" y="347" font-size="12.5" fill="#33383D">攻占奖励 · 打下来</text>
+    <rect x="252" y="322" width="200" height="40" rx="8" fill="#FFFFFF" stroke="#E4DCD2"/>
+    <text x="268" y="347" font-size="12.5" fill="#33383D">占领产出 · 守得住</text>
+    <rect x="468" y="322" width="200" height="40" rx="8" fill="#FFFFFF" stroke="#E4DCD2"/>
+    <text x="484" y="347" font-size="12.5" fill="#33383D">御敌奖励 · 打得回</text>
+  </g>
+  <text x="692" y="347" font-size="12" fill="#7A7F87">只奖励「打下来」，就没人愿意守。</text>
+
+  <text x="36" y="398" font-size="12" fill="#7A7F87">边界处理：首次上线自动激活征兵 · 脱帮后兵力清零且攻占奖励不可重复领取 · 敌人限时撤退 · 全占后快捷征兵转为囤田。</text>
+</svg>
