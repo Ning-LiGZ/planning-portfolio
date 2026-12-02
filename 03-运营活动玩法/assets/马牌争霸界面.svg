@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" font-family="'Microsoft YaHei','PingFang SC',sans-serif">
   <rect width="960" height="520" fill="#FBFAF8"/>
 
-  <text x="36" y="44" font-size="21" font-weight="700" fill="#1F2328">春节活动：卡牌比大小 · 出牌界面原型</text>
+  <text x="36" y="44" font-size="21" font-weight="700" fill="#1F2328">马牌争霸（春节活动）· 出牌界面原型</text>
   <text x="36" y="68" font-size="12.5" fill="#7A7F87">把「比大小」转成可解释的倍率模型——玩家能算出自己赢在哪一步，而不是纯运气</text>
 
   <!-- 屏幕 -->

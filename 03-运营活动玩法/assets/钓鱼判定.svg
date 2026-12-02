@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" font-family="'Microsoft YaHei','PingFang SC',sans-serif">
   <rect width="960" height="420" fill="#FBFAF8"/>
 
-  <text x="36" y="46" font-size="21" font-weight="700" fill="#1F2328">限时玩法：钓鱼 · 遛鱼判定原型</text>
+  <text x="36" y="46" font-size="21" font-weight="700" fill="#1F2328">钓鱼之王（限时玩法）· 遛鱼判定原型</text>
   <text x="36" y="70" font-size="12.5" fill="#7A7F87">三条设计线同时成立：操作天花板 · 付费调节器 · 挂机兜底</text>
 
   <!-- 遛鱼进度 -->
