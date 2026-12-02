@@ -1,0 +1,18 @@
+# 办公软件临时文件
+~$*
+.~lock.*
+*.tmp
+*.bak
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 编辑器
+.vscode/
+.idea/
+
+# 导表/校验产物
+*.log
+dist/

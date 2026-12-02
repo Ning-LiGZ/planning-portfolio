@@ -22,6 +22,7 @@ scan() {
     --exclude-dir=templates \
     --exclude=.gitignore \
     --exclude=check_sensitive.sh \
+    --exclude=check_spec.sh \
     2>/dev/null)
 
   if [ -n "${allow:-}" ] && [ -n "$hits" ]; then
