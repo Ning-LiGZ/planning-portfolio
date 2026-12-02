@@ -1,102 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 430" width="960" height="430" font-family="'Microsoft YaHei','PingFang SC',sans-serif">
-  <rect width="960" height="430" fill="#FBFAF8"/>
-
-  <text x="36" y="44" font-size="21" font-weight="700" fill="#1F2328">沙盘拼图：拼图块类型对照</text>
-  <text x="36" y="68" font-size="12.5" fill="#7A7F87">每块拼图四条边各带一种地形类型；落位时只比对要贴合的那一条边，四条边不必相同。</text>
-
-  <!-- 四个拼图块 -->
-  <g>
-    <rect x="50" y="94" width="84" height="84" rx="8" fill="#FFFFFF" stroke="#E4DCD2"/>
-    <rect x="50" y="96" width="84" height="11" fill="#F2DAD3"/>
-    <rect x="50" y="165" width="84" height="11" fill="#DCE7D6"/>
-    <rect x="52" y="107" width="11" height="58" fill="#F2DAD3"/>
-    <rect x="121" y="107" width="11" height="58" fill="#EADFC8"/>
-    <text x="92" y="146" font-size="15" font-weight="700" fill="#8A9096" text-anchor="middle">A</text>
-    <text x="92" y="200" font-size="11.5" fill="#5F656B" text-anchor="middle">转角块</text>
-  </g>
-  <g>
-    <rect x="170" y="94" width="84" height="84" rx="8" fill="#FFFFFF" stroke="#E4DCD2"/>
-    <rect x="170" y="96" width="84" height="11" fill="#DCE7D6"/>
-    <rect x="170" y="165" width="84" height="11" fill="#DCE7D6"/>
-    <rect x="172" y="107" width="11" height="58" fill="#DCE7D6"/>
-    <rect x="241" y="107" width="11" height="58" fill="#DCE7D6"/>
-    <text x="212" y="146" font-size="15" font-weight="700" fill="#8A9096" text-anchor="middle">B</text>
-    <text x="212" y="200" font-size="11.5" fill="#5F656B" text-anchor="middle">草地块</text>
-  </g>
-  <g>
-    <rect x="290" y="94" width="84" height="84" rx="8" fill="#FFFFFF" stroke="#E4DCD2"/>
-    <rect x="290" y="96" width="84" height="11" fill="#EADFC8"/>
-    <rect x="290" y="165" width="84" height="11" fill="#EADFC8"/>
-    <rect x="292" y="107" width="11" height="58" fill="#DCE7D6"/>
-    <rect x="361" y="107" width="11" height="58" fill="#DCE7D6"/>
-    <text x="332" y="146" font-size="15" font-weight="700" fill="#8A9096" text-anchor="middle">C</text>
-    <text x="332" y="200" font-size="11.5" fill="#5F656B" text-anchor="middle">道路贯通块</text>
-  </g>
-  <g>
-    <rect x="410" y="94" width="84" height="84" rx="8" fill="#FFFFFF" stroke="#E4DCD2"/>
-    <rect x="410" y="96" width="84" height="11" fill="#F2DAD3"/>
-    <rect x="410" y="165" width="84" height="11" fill="#F2DAD3"/>
-    <rect x="412" y="107" width="11" height="58" fill="#F2DAD3"/>
-    <rect x="481" y="107" width="11" height="58" fill="#F2DAD3"/>
-    <text x="452" y="146" font-size="15" font-weight="700" fill="#8A9096" text-anchor="middle">D</text>
-    <text x="452" y="200" font-size="11.5" fill="#5F656B" text-anchor="middle">军营块</text>
-  </g>
-
-  <!-- 对照表 -->
-  <g font-size="11" fill="#9AA0A6">
-    <text x="546" y="106">拼图块</text>
-    <text x="665" y="106" text-anchor="middle">上</text>
-    <text x="737" y="106" text-anchor="middle">右</text>
-    <text x="809" y="106" text-anchor="middle">下</text>
-    <text x="881" y="106" text-anchor="middle">左</text>
-  </g>
-  <path d="M546 114 H912" stroke="#E4DCD2"/>
-
-  <text x="546" y="146" font-size="12.5" fill="#33383D">A  转角块</text>
-  <rect x="641" y="130" width="48" height="22" rx="4" fill="#F2DAD3"/><text x="665" y="145" font-size="10.5" fill="#8A5B52" text-anchor="middle">军营</text>
-  <rect x="713" y="130" width="48" height="22" rx="4" fill="#EADFC8"/><text x="737" y="145" font-size="10.5" fill="#8A6B2C" text-anchor="middle">道路</text>
-  <rect x="785" y="130" width="48" height="22" rx="4" fill="#DCE7D6"/><text x="809" y="145" font-size="10.5" fill="#4E6B47" text-anchor="middle">草地</text>
-  <rect x="857" y="130" width="48" height="22" rx="4" fill="#F2DAD3"/><text x="881" y="145" font-size="10.5" fill="#8A5B52" text-anchor="middle">军营</text>
-  <path d="M546 162 H912" stroke="#EFE9E0"/>
-
-  <text x="546" y="188" font-size="12.5" fill="#33383D">B  草地块</text>
-  <rect x="641" y="172" width="48" height="22" rx="4" fill="#DCE7D6"/><text x="665" y="187" font-size="10.5" fill="#4E6B47" text-anchor="middle">草地</text>
-  <rect x="713" y="172" width="48" height="22" rx="4" fill="#DCE7D6"/><text x="737" y="187" font-size="10.5" fill="#4E6B47" text-anchor="middle">草地</text>
-  <rect x="785" y="172" width="48" height="22" rx="4" fill="#DCE7D6"/><text x="809" y="187" font-size="10.5" fill="#4E6B47" text-anchor="middle">草地</text>
-  <rect x="857" y="172" width="48" height="22" rx="4" fill="#DCE7D6"/><text x="881" y="187" font-size="10.5" fill="#4E6B47" text-anchor="middle">草地</text>
-  <path d="M546 204 H912" stroke="#EFE9E0"/>
-
-  <text x="546" y="230" font-size="12.5" fill="#33383D">C  道路贯通</text>
-  <rect x="641" y="214" width="48" height="22" rx="4" fill="#EADFC8"/><text x="665" y="229" font-size="10.5" fill="#8A6B2C" text-anchor="middle">道路</text>
-  <rect x="713" y="214" width="48" height="22" rx="4" fill="#DCE7D6"/><text x="737" y="229" font-size="10.5" fill="#4E6B47" text-anchor="middle">草地</text>
-  <rect x="785" y="214" width="48" height="22" rx="4" fill="#EADFC8"/><text x="809" y="229" font-size="10.5" fill="#8A6B2C" text-anchor="middle">道路</text>
-  <rect x="857" y="214" width="48" height="22" rx="4" fill="#DCE7D6"/><text x="881" y="229" font-size="10.5" fill="#4E6B47" text-anchor="middle">草地</text>
-  <path d="M546 246 H912" stroke="#EFE9E0"/>
-
-  <text x="546" y="272" font-size="12.5" fill="#33383D">D  军营块</text>
-  <rect x="641" y="256" width="48" height="22" rx="4" fill="#F2DAD3"/><text x="665" y="271" font-size="10.5" fill="#8A5B52" text-anchor="middle">军营</text>
-  <rect x="713" y="256" width="48" height="22" rx="4" fill="#F2DAD3"/><text x="737" y="271" font-size="10.5" fill="#8A5B52" text-anchor="middle">军营</text>
-  <rect x="785" y="256" width="48" height="22" rx="4" fill="#F2DAD3"/><text x="809" y="271" font-size="10.5" fill="#8A5B52" text-anchor="middle">军营</text>
-  <rect x="857" y="256" width="48" height="22" rx="4" fill="#F2DAD3"/><text x="881" y="271" font-size="10.5" fill="#8A5B52" text-anchor="middle">军营</text>
-  <path d="M546 286 H912" stroke="#E4DCD2"/>
-
-  <text x="546" y="308" font-size="11" fill="#9AA0A6">同一张沙盘上四种块都可能出现，玩家要判断的是「哪条边朝哪边」。</text>
-  <text x="546" y="328" font-size="11" fill="#9AA0A6">各类块的数量由拼图库控制，库用尽时无法继续落位。</text>
-
-  <!-- 判定规则 -->
-  <text x="36" y="248" font-size="11.5" fill="#9AA0A6" letter-spacing="1">落位判定顺序</text>
-  <g font-size="12.5" fill="#5F656B">
-    <circle cx="44" cy="268" r="8" fill="#2F5D62"/><text x="44" y="272" font-size="10.5" fill="#FFFFFF" text-anchor="middle">1</text>
-    <text x="60" y="272">取新拼图朝外的那条边（要贴过去的一边）</text>
-    <circle cx="44" cy="296" r="8" fill="#2F5D62"/><text x="44" y="300" font-size="10.5" fill="#FFFFFF" text-anchor="middle">2</text>
-    <text x="60" y="300">取目标格子对侧那条边</text>
-    <circle cx="44" cy="324" r="8" fill="#2F5D62"/><text x="44" y="328" font-size="10.5" fill="#FFFFFF" text-anchor="middle">3</text>
-    <text x="60" y="328">两条边类型相同 → 允许落位；不同 → 判定失败并高亮不可落位</text>
-  </g>
-
-  <rect x="36" y="348" width="486" height="52" rx="9" fill="#FFFFFF" stroke="#E4DCD2"/>
-  <text x="52" y="370" font-size="12" font-weight="700" fill="#B23A2F">为什么不是「四边全等」才算可拼</text>
-  <text x="52" y="390" font-size="11.5" fill="#5F656B">只比对贴合边，才能产出转角块与贯通块这类有信息量的拼图。</text>
-
-  <text x="36" y="418" font-size="11" fill="#9AA0A6">注：边的颜色仅表示地形类型，实际美术表现不在本文档范围内。</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 792" width="980" height="792" font-family="system-ui,-apple-system,Segoe UI,Microsoft YaHei,sans-serif">
+<rect width="980" height="792" fill="#FFFFFF"/>
+<text x="50" y="42" font-size="19" font-weight="600" fill="#2C3E3C">沙盘拼图库：18 种拼图 / 共 98 块</text>
+<text x="50" y="68" font-size="12.5" fill="#6B7C79">每块拼图 = 四条边 + 一个中心，五个位置各自取「草地 / 道路 / 军营」之一；接壤判定只比对贴合的那一条边，不看整块。</text>
+<text x="50" y="88" font-size="12.5" fill="#6B7C79">下方数字是该类型在库中的块数。贯通路只给 12 块、全军营只给 2 块 —— 配比本身就是一档难度旋钮。</text>
+<rect x="50" y="110" width="26" height="16" fill="#C8E5B3" stroke="#9FB0AA" stroke-width="1"/>
+<text x="82" y="123" font-size="12" fill="#2C3E3C">草地边</text>
+<rect x="162" y="110" width="26" height="16" fill="#FFFFFF" stroke="#9FB0AA" stroke-width="1"/>
+<text x="194" y="123" font-size="12" fill="#2C3E3C">道路边</text>
+<rect x="274" y="110" width="26" height="16" fill="#F6B587" stroke="#9FB0AA" stroke-width="1"/>
+<text x="306" y="123" font-size="12" fill="#2C3E3C">军营边</text>
+<rect x="386" y="110" width="26" height="16" fill="#4A74CB" stroke="#9FB0AA" stroke-width="1"/>
+<text x="418" y="123" font-size="12" fill="#2C3E3C">军营中心</text>
+<line x1="50" y1="142" x2="930" y2="142" stroke="#E4EAE8" stroke-width="1"/>
+<rect x="50" y="174" width="92" height="92" fill="#C8E5B3"/><path d="M91.998,266 h8.004 V220.0 h-8.004 Z" fill="#FFFFFF"/><rect x="77.6" y="201.6" width="36.800000000000004" height="36.800000000000004" fill="#F6B587"/><rect x="77.6" y="201.6" width="36.800000000000004" height="36.800000000000004" fill="#4A74CB" stroke="#2F57A6" stroke-width="1.4" rx="1.5"/><rect x="50" y="174" width="92" height="92" fill="none" stroke="#9FB0AA" stroke-width="1"/>
+<text x="96.0" y="288" font-size="13" fill="#6B7C79" text-anchor="middle">2</text>
+<rect x="166" y="174" width="92" height="92" fill="#C8E5B3"/><path d="M207.998,174 h8.004 V220.0 h-8.004 Z" fill="#FFFFFF"/><path d="M207.998,266 h8.004 V220.0 h-8.004 Z" fill="#FFFFFF"/><rect x="166" y="174" width="92" height="92" fill="none" stroke="#9FB0AA" stroke-width="1"/>
+<text x="212.0" y="288" font-size="13" fill="#6B7C79" text-anchor="middle">12</text>
+<rect x="282" y="174" width="92" height="92" fill="#C8E5B3"/><path d="M374,215.998 v8.004 H328.0 v-8.004 Z" fill="#FFFFFF"/><path d="M323.998,266 h8.004 V220.0 h-8.004 Z" fill="#FFFFFF"/><rect x="282" y="174" width="92" height="92" fill="none" stroke="#9FB0AA" stroke-width="1"/>
+<text x="328.0" y="288" font-size="13" fill="#6B7C79" text-anchor="middle">12</text>
+<rect x="398" y="174" width="92" height="92" fill="#C8E5B3"/><path d="M490,215.998 v8.004 H444.0 v-8.004 Z" fill="#FFFFFF"/><path d="M439.998,266 h8.004 V220.0 h-8.004 Z" fill="#FFFFFF"/><path d="M398,215.998 v8.004 H444.0 v-8.004 Z" fill="#FFFFFF"/><rect x="425.6" y="201.6" width="36.800000000000004" height="36.800000000000004" fill="#F6B587"/><rect x="425.6" y="201.6" width="36.800000000000004" height="36.800000000000004" fill="#4A74CB" stroke="#2F57A6" stroke-width="1.4" rx="1.5"/><rect x="398" y="174" width="92" height="92" fill="none" stroke="#9FB0AA" stroke-width="1"/>
+<text x="444.0" y="288" font-size="13" fill="#6B7C79" text-anchor="middle">5</text>
+<rect x="514" y="174" width="92" height="92" fill="#C8E5B3"/><path d="M555.998,174 h8.004 V220.0 h-8.004 Z" fill="#FFFFFF"/><path d="M606,215.998 v8.004 H560.0 v-8.004 Z" fill="#FFFFFF"/><path d="M555.998,266 h8.004 V220.0 h-8.004 Z" fill="#FFFFFF"/><path d="M514,215.998 v8.004 H560.0 v-8.004 Z" fill="#FFFFFF"/><rect x="541.6" y="201.6" width="36.800000000000004" height="36.800000000000004" fill="#F6B587"/><rect x="541.6" y="201.6" width="36.800000000000004" height="36.800000000000004" fill="#4A74CB" stroke="#2F57A6" stroke-width="1.4" rx="1.5"/><rect x="514" y="174" width="92" height="92" fill="none" stroke="#9FB0AA" stroke-width="1"/>
+<text x="560.0" y="288" font-size="13" fill="#6B7C79" text-anchor="middle">2</text>
+<rect x="630" y="174" width="92" height="92" fill="#C8E5B3"/><polygon points="630.0,174.0 722.0,174.0 707.3,205.3 644.7,205.3" fill="#F6B587"/><rect x="630" y="174" width="92" height="92" fill="none" stroke="#9FB0AA" stroke-width="1"/>
+<text x="676.0" y="288" font-size="13" fill="#6B7C79" text-anchor="middle">10</text>
+<rect x="50" y="290" width="92" height="92" fill="#C8E5B3"/><polygon points="50.0,290.0 142.0,290.0 127.3,321.3 64.7,321.3" fill="#F6B587"/><path d="M142,331.998 v8.004 H96.0 v-8.004 Z" fill="#FFFFFF"/><path d="M50,331.998 v8.004 H96.0 v-8.004 Z" fill="#FFFFFF"/><rect x="50" y="290" width="92" height="92" fill="none" stroke="#9FB0AA" stroke-width="1"/>
+<text x="96.0" y="404" font-size="13" fill="#6B7C79" text-anchor="middle">5</text>
+<rect x="166" y="290" width="92" height="92" fill="#C8E5B3"/><polygon points="166.0,290.0 258.0,290.0 243.3,321.3 180.7,321.3" fill="#F6B587"/><path d="M207.998,382 h8.004 V336.0 h-8.004 Z" fill="#FFFFFF"/><path d="M166,331.998 v8.004 H212.0 v-8.004 Z" fill="#FFFFFF"/><rect x="166" y="290" width="92" height="92" fill="none" stroke="#9FB0AA" stroke-width="1"/>
+<text x="212.0" y="404" font-size="13" fill="#6B7C79" text-anchor="middle">5</text>
+<rect x="282" y="290" width="92" height="92" fill="#C8E5B3"/><polygon points="282.0,290.0 374.0,290.0 359.3,321.3 296.7,321.3" fill="#F6B587"/><path d="M374,331.998 v8.004 H328.0 v-8.004 Z" fill="#FFFFFF"/><path d="M323.998,382 h8.004 V336.0 h-8.004 Z" fill="#FFFFFF"/><rect x="282" y="290" width="92" height="92" fill="none" stroke="#9FB0AA" stroke-width="1"/>
+<text x="328.0" y="404" font-size="13" fill="#6B7C79" text-anchor="middle">5</text>
+<rect x="398" y="290" width="92" height="92" fill="#C8E5B3"/><polygon points="398.0,290.0 490.0,290.0 475.3,321.3 412.7,321.3" fill="#F6B587"/><path d="M490,331.998 v8.004 H444.0 v-8.004 Z" fill="#FFFFFF"/><path d="M439.998,382 h8.004 V336.0 h-8.004 Z" fill="#FFFFFF"/><path d="M398,331.998 v8.004 H444.0 v-8.004 Z" fill="#FFFFFF"/><rect x="425.6" y="317.6" width="36.800000000000004" height="36.800000000000004" fill="#F6B587"/><rect x="425.6" y="317.6" width="36.800000000000004" height="36.800000000000004" fill="#4A74CB" stroke="#2F57A6" stroke-width="1.4" rx="1.5"/><rect x="398" y="290" width="92" height="92" fill="none" stroke="#9FB0AA" stroke-width="1"/>
+<text x="444.0" y="404" font-size="13" fill="#6B7C79" text-anchor="middle">5</text>
+<rect x="514" y="290" width="92" height="92" fill="#C8E5B3"/><polygon points="514.0,382.0 606.0,382.0 591.3,350.7 514.0,350.7" fill="#F6B587"/><polygon points="514.0,290.0 514.0,382.0 545.3,382.0 545.3,304.7" fill="#F6B587"/><rect x="514" y="290" width="92" height="92" fill="none" stroke="#9FB0AA" stroke-width="1"/>
+<text x="560.0" y="404" font-size="13" fill="#6B7C79" text-anchor="middle">5</text>
+<rect x="630" y="290" width="92" height="92" fill="#C8E5B3"/><polygon points="630.0,290.0 722.0,290.0 707.3,321.3 630.0,321.3" fill="#F6B587"/><polygon points="630.0,290.0 630.0,382.0 661.3,367.3 661.3,290.0" fill="#F6B587"/><path d="M722,331.998 v8.004 H676.0 v-8.004 Z" fill="#FFFFFF"/><path d="M671.998,382 h8.004 V336.0 h-8.004 Z" fill="#FFFFFF"/><rect x="630" y="290" width="92" height="92" fill="none" stroke="#9FB0AA" stroke-width="1"/>
+<text x="676.0" y="404" font-size="13" fill="#6B7C79" text-anchor="middle">5</text>
+<rect x="50" y="406" width="92" height="92" fill="#C8E5B3"/><polygon points="50.0,406.0 142.0,406.0 142.0,437.3 64.7,437.3" fill="#F6B587"/><polygon points="142.0,406.0 142.0,498.0 110.7,483.3 110.7,406.0" fill="#F6B587"/><rect x="50" y="406" width="92" height="92" fill="none" stroke="#9FB0AA" stroke-width="1"/>
+<text x="96.0" y="520" font-size="13" fill="#6B7C79" text-anchor="middle">4</text>
+<rect x="166" y="406" width="92" height="92" fill="#C8E5B3"/><polygon points="166.0,406.0 258.0,406.0 243.3,437.3 180.7,437.3" fill="#F6B587"/><polygon points="166.0,498.0 258.0,498.0 243.3,466.7 180.7,466.7" fill="#F6B587"/><rect x="166" y="406" width="92" height="92" fill="none" stroke="#9FB0AA" stroke-width="1"/>
+<text x="212.0" y="520" font-size="13" fill="#6B7C79" text-anchor="middle">4</text>
+<rect x="282" y="406" width="92" height="92" fill="#C8E5B3"/><polygon points="374.0,406.0 374.0,498.0 342.7,483.3 342.7,420.7" fill="#F6B587"/><polygon points="282.0,406.0 282.0,498.0 313.3,483.3 313.3,420.7" fill="#F6B587"/><rect x="309.6" y="433.6" width="36.800000000000004" height="36.800000000000004" fill="#F6B587"/><rect x="282" y="406" width="92" height="92" fill="none" stroke="#9FB0AA" stroke-width="1"/>
+<text x="328.0" y="520" font-size="13" fill="#6B7C79" text-anchor="middle">5</text>
+<rect x="398" y="406" width="92" height="92" fill="#C8E5B3"/><polygon points="398.0,406.0 490.0,406.0 490.0,437.3 398.0,437.3" fill="#F6B587"/><polygon points="490.0,406.0 490.0,498.0 458.7,483.3 458.7,406.0" fill="#F6B587"/><polygon points="398.0,406.0 398.0,498.0 429.3,483.3 429.3,406.0" fill="#F6B587"/><path d="M439.998,498 h8.004 V452.0 h-8.004 Z" fill="#FFFFFF"/><rect x="425.6" y="433.6" width="36.800000000000004" height="36.800000000000004" fill="#F6B587"/><rect x="398" y="406" width="92" height="92" fill="none" stroke="#9FB0AA" stroke-width="1"/>
+<text x="444.0" y="520" font-size="13" fill="#6B7C79" text-anchor="middle">5</text>
+<rect x="514" y="406" width="92" height="92" fill="#C8E5B3"/><polygon points="514.0,406.0 606.0,406.0 606.0,437.3 514.0,437.3" fill="#F6B587"/><polygon points="606.0,406.0 606.0,498.0 574.7,483.3 574.7,406.0" fill="#F6B587"/><polygon points="514.0,406.0 514.0,498.0 545.3,483.3 545.3,406.0" fill="#F6B587"/><rect x="541.6" y="433.6" width="36.800000000000004" height="36.800000000000004" fill="#F6B587"/><rect x="514" y="406" width="92" height="92" fill="none" stroke="#9FB0AA" stroke-width="1"/>
+<text x="560.0" y="520" font-size="13" fill="#6B7C79" text-anchor="middle">5</text>
+<rect x="630" y="406" width="92" height="92" fill="#C8E5B3"/><polygon points="630.0,406.0 722.0,406.0 722.0,437.3 630.0,437.3" fill="#F6B587"/><polygon points="722.0,406.0 722.0,498.0 690.7,498.0 690.7,406.0" fill="#F6B587"/><polygon points="630.0,498.0 722.0,498.0 722.0,466.7 630.0,466.7" fill="#F6B587"/><polygon points="630.0,406.0 630.0,498.0 661.3,498.0 661.3,406.0" fill="#F6B587"/><rect x="657.6" y="433.6" width="36.800000000000004" height="36.800000000000004" fill="#F6B587"/><rect x="630" y="406" width="92" height="92" fill="none" stroke="#9FB0AA" stroke-width="1"/>
+<text x="676.0" y="520" font-size="13" fill="#6B7C79" text-anchor="middle">2</text>
+<line x1="50" y1="536" x2="930" y2="536" stroke="#E4EAE8" stroke-width="1"/>
+<text x="50" y="562" font-size="13" font-weight="600" fill="#2C3E3C">接壤判定</text>
+<rect x="50" y="572" width="47" height="47" fill="#C8E5B3"/><path d="M97,593.25 v4.5 H73.5 v-4.5 Z" fill="#FFFFFF"/><rect x="50" y="572" width="47" height="47" fill="none" stroke="#9FB0AA" stroke-width="1"/>
+<rect x="101" y="572" width="47" height="47" fill="#C8E5B3"/><path d="M101,593.25 v4.5 H124.5 v-4.5 Z" fill="#FFFFFF"/><rect x="101" y="572" width="47" height="47" fill="none" stroke="#9FB0AA" stroke-width="1"/>
+<text x="156" y="600.5" font-size="11.5" fill="#2F8F5B">道路接道路 ✓ 可落位</text>
+<rect x="50" y="640" width="47" height="47" fill="#C8E5B3"/><path d="M97,661.25 v4.5 H73.5 v-4.5 Z" fill="#FFFFFF"/><rect x="50" y="640" width="47" height="47" fill="none" stroke="#9FB0AA" stroke-width="1"/>
+<rect x="101" y="640" width="47" height="47" fill="#C8E5B3"/><rect x="101" y="640" width="47" height="47" fill="none" stroke="#9FB0AA" stroke-width="1"/>
+<text x="156" y="668.5" font-size="11.5" fill="#B23A2F">道路接草地 ✗ 不可落位</text>
+<text x="380" y="562" font-size="13" font-weight="600" fill="#2C3E3C">落位必须同时满足</text>
+<text x="380" y="584" font-size="12" fill="#2C3E3C">① <tspan font-weight="600">按获得顺序使用</tspan>　<tspan font-size="11.5" fill="#6B7C79">手里最早拿到的那块必须先拼</tspan></text>
+<text x="380" y="611" font-size="12" fill="#2C3E3C">② <tspan font-weight="600">与场上拼图接壤</tspan>　<tspan font-size="11.5" fill="#6B7C79">必须贴着已有拼图的边</tspan></text>
+<text x="380" y="638" font-size="12" fill="#2C3E3C">③ <tspan font-weight="600">贴合边类型相同</tspan>　<tspan font-size="11.5" fill="#6B7C79">草地接草地、道路接道路、军营接军营</tspan></text>
+<text x="380" y="665" font-size="12" fill="#2C3E3C">④ <tspan font-weight="600">允许旋转</tspan>　<tspan font-size="11.5" fill="#6B7C79">多种落法随机取一种，可旋转到合法姿态</tspan></text>
+<rect x="706" y="544" width="226" height="132" rx="6" fill="#F7F9F6" stroke="#E4EAE8"/>
+<text x="722" y="568" font-size="12.5" font-weight="600" fill="#2C3E3C">计分：连成片才翻倍</text>
+<text x="722" y="590" font-size="11.5" fill="#6B7C79">道路未贯通：含路拼图各 1 分</text>
+<text x="722" y="611" font-size="11.5" fill="#6B7C79">道路贯通（两端有建筑）：2 分</text>
+<text x="722" y="632" font-size="11.5" fill="#6B7C79">军营未闭合：含军营拼图各 2 分</text>
+<text x="722" y="653" font-size="11.5" fill="#6B7C79">军营闭合：各 4 分</text>
+<rect x="50" y="700" width="882" height="66" rx="6" fill="#FBFCFA" stroke="#E4EAE8"/>
+<text x="70" y="726" font-size="12.5" fill="#2C3E3C">取图限制：某类拼图发完即不再产出 —— 「手上剩的是哪几块」于是成了资源约束，而不只是运气。</text>
+<text x="70" y="750" font-size="12.5" fill="#2C3E3C">发放校验：发牌时校验该块至少有一条边在场上存在，否则必然压死，这张牌就不能发。</text>
 </svg>
