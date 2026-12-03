@@ -9,10 +9,10 @@
 | 你遇到的症状 | 这套模板的对策 | 对应条款 |
 |---|---|---|
 | 策划案、口头结论、程序实现三者不一致，说不清哪个对 | `spec.md` 是唯一业务事实源，冲突时以文字规则为准 | 第二条 |
-| 设计稿改了四版，文档没跟上，上线用了 v2 的数 | 设计依据清单 + 澄清日志保留版本演进 | 第四条、第八条 |
-| 一个需求横跨五个域，塞一份文档里谁都不敢改 | 按功能域拆 `modules/`，规则不复制只引用 | 第六条、第七条 |
+| 设计稿改了四版，文档没跟上，上线用了 v2 的数 | 设计依据清单 + 澄清日志保留版本演进 | 第四条、第七条 |
+| 一个需求横跨五个域，塞一份文档里谁都不敢改 | 按功能域拆 `modules/`，规则不复制只引用 | 第五条、第六条 |
 | "这里之后再说"最后全变成返工 | 未定项强制标 `[NEEDS CLARIFICATION]` 并登记待澄清表 | 第三条 |
-| 验收时发现规则不可测 | 每条规则至少映射一条验收场景 | 第十条 |
+| 验收时发现规则不可测 | 每条规则至少映射一条验收场景 | 第九条 |
 
 ## 一、先用一分钟判断：你该不该用这套模板
 
@@ -76,7 +76,7 @@ bash scripts/check_spec.sh --strict
 | 路径 | 作用 |
 |---|---|
 | `constitution.md` | **硬性条款**。每条含「强制要求 / 判定方式 / 例外」。豁免必须写在 `spec.md` 的「豁免记录」里 |
-| `templates/` | 七份空模板：spec / module / config / 三份 checklist / images-README |
+| `templates/` | 八份空模板：spec / module / modules-README / config / 三份 checklist / images-README |
 | `example/` | 一份填完的虚构示例，展示"达标"长什么样。**不要改它来当你的需求** |
 | `docs/流程与门禁.md` | S0→S4 五阶段的入口条件、产出、出口门禁 |
 | `docs/反模式清单.md` | 八种常见失败模式：症状、根因、修法 |
@@ -84,7 +84,7 @@ bash scripts/check_spec.sh --strict
 
 ## 六、当成模板仓库用
 
-本目录是自包含的（自带 `README` / `LICENSE` / `.gitignore` / `.github`），可以直接作为独立仓库的根目录：
+本目录是自包含的（自带 `README` / `LICENSE` / `.gitignore` / `constitution.md` / `example`），可以直接作为独立仓库的根目录：
 
 1. 在 GitHub 新建一个空仓库（**不要**勾 README / gitignore / license）；
 2. 把本目录内容复制到新仓库根目录后 `git init` 并 push；

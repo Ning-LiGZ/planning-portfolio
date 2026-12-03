@@ -52,7 +52,7 @@
 
 ## 模块化开发文档（仅 L 级；未达拆分阈值时删除本节）
 
-- [模块 SPEC 索引](modules/README.md)：{{已拆为 N 个模块 / `[NEEDS CLARIFICATION: 待 S1 评审后按域拆分]`}}
+- 模块 SPEC 索引（`modules/README.md`）：{{已拆为 N 个模块 / `[NEEDS CLARIFICATION: 待 S1 评审后按域拆分]`}}
 
 > 总 spec 是唯一业务事实源；模块文档只补数据所有权、相关配置、独立验收、跨模块依赖。
 
