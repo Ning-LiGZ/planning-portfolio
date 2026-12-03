@@ -49,7 +49,7 @@ scan "手机号"             '1[3-9][0-9]{9}'
 scan "非本人邮箱"          '[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.(com|cn|net|org|io)' '2653673961@qq\.com'
 scan "保密标记"            '(机密|内部资料|禁止外传|仅限内部|不得外传|Confidential|Internal Only)'
 scan "疑似密钥"            '(api[_-]?key|secret|passwd|password|token)[[:space:]]*[:=][[:space:]]*[A-Za-z0-9_\-]{6,}'
-scan "未替换的占位符"        '(【[^】]*】|TODO|FIXME|XXX|待补充|your-?name)'
+scan "未替换的占位符"        '(【[^】]*】|\bTODO\b|\bFIXME\b|\bXXX\b|待补充|your-?name)'
 
 echo ""
 echo "== 文件类型检查 =="
